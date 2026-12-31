@@ -1,0 +1,453 @@
+{
+ "version": 1,
+ "default": "classic-wood",
+ "skins": [
+  {
+   "id": "classic-wood",
+   "name": "Класическо дърво",
+   "note": "Орех, матово зелено сукно, слонова кост",
+   "palette": {
+    "bg1": "#1d4a36",
+    "bg2": "#12301f",
+    "bg3": "#0b1d15",
+    "ink": "#f6efe0",
+    "soft": "#b9c9bd",
+    "accent": "#d9b36c",
+    "accent2": "#b98d45",
+    "onAccent": "#21170a",
+    "panel": "#16271f",
+    "panel2": "#0c1812",
+    "glow": "#f0cd84",
+    "good": "#24583c"
+   },
+   "fallback": {
+    "field": "#123d2a",
+    "frame": "#6a4530",
+    "frame2": "#4a2e1f",
+    "pointA": "#e4cda3",
+    "pointB": "#5b3220",
+    "line": "#0000",
+    "tray": "#0d2f20"
+   },
+   "pieces": {
+    "light": {
+     "face": "#efe3c8",
+     "edge": "#c9b48b",
+     "mark": "#a98f62"
+    },
+    "dark": {
+     "face": "#5e3019",
+     "edge": "#33180b",
+     "mark": "#a5673f"
+    },
+    "die": {
+     "face": "#f0e6d0",
+     "pip": "#231a14"
+    }
+   },
+   "images": {
+    "boardBg": "classic-wood/board-bg.png",
+    "frame": "classic-wood/frame.png",
+    "checkerLight": "classic-wood/checker-light.png",
+    "checkerDark": "classic-wood/checker-dark.png",
+    "dice": [
+     "classic-wood/dice-1.png",
+     "classic-wood/dice-2.png",
+     "classic-wood/dice-3.png",
+     "classic-wood/dice-4.png",
+     "classic-wood/dice-5.png",
+     "classic-wood/dice-6.png"
+    ],
+    "preview": "classic-wood/preview.png"
+   },
+   "board": {
+    "w": 514.95,
+    "h": 329.98,
+    "pointWidth": 30.6,
+    "points": [
+     { "x": 441.87, "base": 312.85, "tip": 195.25 },
+     { "x": 411.27, "base": 312.85, "tip": 195.25 },
+     { "x": 380.67, "base": 312.85, "tip": 195.25 },
+     { "x": 350.07, "base": 312.85, "tip": 195.25 },
+     { "x": 319.47, "base": 312.85, "tip": 195.25 },
+     { "x": 288.87, "base": 312.85, "tip": 195.25 },
+     { "x": 226.07, "base": 312.85, "tip": 195.25 },
+     { "x": 195.47, "base": 312.85, "tip": 195.25 },
+     { "x": 164.87, "base": 312.85, "tip": 195.25 },
+     { "x": 134.27, "base": 312.85, "tip": 195.25 },
+     { "x": 103.67, "base": 312.85, "tip": 195.25 },
+     { "x": 73.07, "base": 312.85, "tip": 195.25 },
+     { "x": 73.07, "base": 18.27, "tip": 135.3 },
+     { "x": 103.67, "base": 18.27, "tip": 135.3 },
+     { "x": 134.27, "base": 18.27, "tip": 135.3 },
+     { "x": 164.87, "base": 18.27, "tip": 135.3 },
+     { "x": 195.47, "base": 18.27, "tip": 135.3 },
+     { "x": 226.07, "base": 18.27, "tip": 135.3 },
+     { "x": 288.87, "base": 18.27, "tip": 135.3 },
+     { "x": 319.47, "base": 18.27, "tip": 135.3 },
+     { "x": 350.07, "base": 18.27, "tip": 135.3 },
+     { "x": 380.67, "base": 18.27, "tip": 135.3 },
+     { "x": 411.27, "base": 18.27, "tip": 135.3 },
+     { "x": 441.87, "base": 18.27, "tip": 135.3 }
+    ],
+    "bar": {
+     "x": 258.04,
+     "top": [43.39, 134.73],
+     "bottom": [195.82, 287.16]
+    },
+    "field": {
+     "left": [54.81, 244.34],
+     "right": [272.89, 461.28],
+     "top": 14.84,
+     "bottom": 316.85
+    },
+    "trays": {
+     "leftTop": [14.27, 14.84, 30.26, 97.05],
+     "leftBottom": [14.27, 218.65, 30.26, 95.91],
+     "rightTop": [470.99, 14.84, 30.26, 97.05],
+     "rightBottom": [470.99, 218.65, 30.26, 95.91]
+    }
+   },
+   "motion": [
+    {
+     "src": "classic-wood/spin-1.png",
+     "body": [43.0, 41.33, 21.5, 19.17, 35.67]
+    },
+    {
+     "src": "classic-wood/spin-2.png",
+     "body": [48.67, 44.67, 24.5, 18.67, 37.67]
+    },
+    {
+     "src": "classic-wood/spin-3.png",
+     "body": [49.33, 43.67, 25.5, 23.33, 36.33]
+    },
+    {
+     "src": "classic-wood/spin-4.png",
+     "body": [39.33, 41.0, 19.0, 19.33, 36.67]
+    }
+   ]
+  },
+  {
+   "id": "obsidian-minimal",
+   "name": "Обсидиан",
+   "note": "Графит, тъмно синьо, матово злато",
+   "palette": {
+    "bg1": "#2a333d",
+    "bg2": "#1c232b",
+    "bg3": "#12171d",
+    "ink": "#eef1f4",
+    "soft": "#9fabb7",
+    "accent": "#c9a86a",
+    "accent2": "#a98a50",
+    "onAccent": "#17130a",
+    "panel": "#1d242c",
+    "panel2": "#11161b",
+    "glow": "#e0c188",
+    "good": "#274a3c"
+   },
+   "fallback": {
+    "field": "#15181d",
+    "frame": "#3c3f43",
+    "frame2": "#2a2d31",
+    "pointA": "#2b2f34",
+    "pointB": "#22303f",
+    "line": "#b89a63",
+    "tray": "#101317"
+   },
+   "pieces": {
+    "light": {
+     "face": "#e9e6df",
+     "edge": "#b9b4a8",
+     "mark": "#c9c4b8"
+    },
+    "dark": {
+     "face": "#444b54",
+     "edge": "#c9c2b2",
+     "mark": "#54585e"
+    },
+    "die": {
+     "face": "#ece9e2",
+     "pip": "#1d2126"
+    }
+   },
+   "images": {
+    "boardBg": "obsidian-minimal/board-bg.png",
+    "frame": "obsidian-minimal/frame.png",
+    "checkerLight": "obsidian-minimal/checker-light.png",
+    "checkerDark": "obsidian-minimal/checker-dark.png",
+    "dice": [
+     "obsidian-minimal/dice-1.png",
+     "obsidian-minimal/dice-2.png",
+     "obsidian-minimal/dice-3.png",
+     "obsidian-minimal/dice-4.png",
+     "obsidian-minimal/dice-5.png",
+     "obsidian-minimal/dice-6.png"
+    ],
+    "preview": "obsidian-minimal/preview.png"
+   },
+   "board": {
+    "w": 503.2,
+    "h": 318.47,
+    "pointWidth": 30.6,
+    "points": [
+     { "x": 435.2, "base": 303.73, "tip": 190.97 },
+     { "x": 404.6, "base": 303.73, "tip": 190.97 },
+     { "x": 374.0, "base": 303.73, "tip": 190.97 },
+     { "x": 343.4, "base": 303.73, "tip": 190.97 },
+     { "x": 312.8, "base": 303.73, "tip": 190.97 },
+     { "x": 282.2, "base": 303.73, "tip": 190.97 },
+     { "x": 221.0, "base": 303.73, "tip": 190.97 },
+     { "x": 190.4, "base": 303.73, "tip": 190.97 },
+     { "x": 159.8, "base": 303.73, "tip": 190.97 },
+     { "x": 129.2, "base": 303.73, "tip": 190.97 },
+     { "x": 98.6, "base": 303.73, "tip": 190.97 },
+     { "x": 68.0, "base": 303.73, "tip": 190.97 },
+     { "x": 68.0, "base": 15.3, "tip": 128.63 },
+     { "x": 98.6, "base": 15.3, "tip": 128.63 },
+     { "x": 129.2, "base": 15.3, "tip": 128.63 },
+     { "x": 159.8, "base": 15.3, "tip": 128.63 },
+     { "x": 190.4, "base": 15.3, "tip": 128.63 },
+     { "x": 221.0, "base": 15.3, "tip": 128.63 },
+     { "x": 282.2, "base": 15.3, "tip": 128.63 },
+     { "x": 312.8, "base": 15.3, "tip": 128.63 },
+     { "x": 343.4, "base": 15.3, "tip": 128.63 },
+     { "x": 374.0, "base": 15.3, "tip": 128.63 },
+     { "x": 404.6, "base": 15.3, "tip": 128.63 },
+     { "x": 435.2, "base": 15.3, "tip": 128.63 }
+    ],
+    "bar": {
+     "x": 251.6,
+     "top": [30.03, 126.37],
+     "bottom": [192.67, 289.57]
+    },
+    "field": {
+     "left": [51.57, 236.87],
+     "right": [266.9, 452.2],
+     "top": 14.17,
+     "bottom": 304.87
+    },
+    "trays": {
+     "leftTop": [13.6, 14.17, 27.2, 114.47],
+     "leftBottom": [13.6, 190.4, 27.2, 113.9],
+     "rightTop": [461.83, 14.17, 27.2, 114.47],
+     "rightBottom": [461.83, 190.4, 27.2, 113.9]
+    }
+   }
+  },
+  {
+   "id": "neon-cyber",
+   "name": "Неон",
+   "note": "Карбон, циан и магента",
+   "palette": {
+    "bg1": "#1a2038",
+    "bg2": "#10142a",
+    "bg3": "#080a14",
+    "ink": "#eef6ff",
+    "soft": "#9fb0d0",
+    "accent": "#3fd8f5",
+    "accent2": "#1fa6d8",
+    "onAccent": "#04161d",
+    "panel": "#12162a",
+    "panel2": "#0a0c1a",
+    "glow": "#5ce9ff",
+    "good": "#0f4a55"
+   },
+   "fallback": {
+    "field": "#0e1018",
+    "frame": "#3b3f4c",
+    "frame2": "#23262f",
+    "pointA": "#3a1236",
+    "pointB": "#0d3040",
+    "line": "#ff5fd8",
+    "lineB": "#3fd8f5",
+    "tray": "#07080d"
+   },
+   "pieces": {
+    "light": {
+     "face": "#0f5266",
+     "edge": "#5ce9ff",
+     "mark": "#4fe3ff"
+    },
+    "dark": {
+     "face": "#5a1450",
+     "edge": "#ff7fe0",
+     "mark": "#ff5cd6"
+    },
+    "die": {
+     "face": "#101a30",
+     "pip": "#4fe3ff"
+    }
+   },
+   "images": {
+    "boardBg": "neon-cyber/board-bg.png",
+    "frame": "neon-cyber/frame.png",
+    "checkerLight": "neon-cyber/checker-light.png",
+    "checkerDark": "neon-cyber/checker-dark.png",
+    "dice": [
+     "neon-cyber/dice-1.png",
+     "neon-cyber/dice-2.png",
+     "neon-cyber/dice-3.png",
+     "neon-cyber/dice-4.png",
+     "neon-cyber/dice-5.png",
+     "neon-cyber/dice-6.png"
+    ],
+    "preview": "neon-cyber/preview.png"
+   },
+   "board": {
+    "w": 514.53,
+    "h": 308.27,
+    "pointWidth": 30.6,
+    "points": [
+     { "x": 444.04, "base": 291.49, "tip": 183.6 },
+     { "x": 413.44, "base": 291.49, "tip": 183.6 },
+     { "x": 382.84, "base": 291.49, "tip": 183.6 },
+     { "x": 352.24, "base": 291.49, "tip": 183.6 },
+     { "x": 321.64, "base": 291.49, "tip": 183.6 },
+     { "x": 291.04, "base": 291.49, "tip": 183.6 },
+     { "x": 222.59, "base": 291.49, "tip": 183.6 },
+     { "x": 191.99, "base": 291.49, "tip": 183.6 },
+     { "x": 161.39, "base": 291.49, "tip": 183.6 },
+     { "x": 130.79, "base": 291.49, "tip": 183.6 },
+     { "x": 100.19, "base": 291.49, "tip": 183.6 },
+     { "x": 69.59, "base": 291.49, "tip": 183.6 },
+     { "x": 69.59, "base": 19.04, "tip": 126.93 },
+     { "x": 100.19, "base": 19.04, "tip": 126.93 },
+     { "x": 130.79, "base": 19.04, "tip": 126.93 },
+     { "x": 161.39, "base": 19.04, "tip": 126.93 },
+     { "x": 191.99, "base": 19.04, "tip": 126.93 },
+     { "x": 222.59, "base": 19.04, "tip": 126.93 },
+     { "x": 291.04, "base": 19.04, "tip": 126.93 },
+     { "x": 321.64, "base": 19.04, "tip": 126.93 },
+     { "x": 352.24, "base": 19.04, "tip": 126.93 },
+     { "x": 382.84, "base": 19.04, "tip": 126.93 },
+     { "x": 413.44, "base": 19.04, "tip": 126.93 },
+     { "x": 444.04, "base": 19.04, "tip": 126.93 }
+    ],
+    "bar": {
+     "x": 257.04,
+     "top": [80.24, 151.41],
+     "bottom": [157.76, 229.84]
+    },
+    "field": {
+     "left": [51.23, 238.91],
+     "right": [275.17, 463.31],
+     "top": 16.77,
+     "bottom": 292.85
+    },
+    "trays": {
+     "leftTop": [16.77, 17.23, 27.65, 101.09],
+     "leftBottom": [16.77, 190.4, 27.65, 101.55],
+     "rightTop": [469.65, 17.23, 28.11, 101.09],
+     "rightBottom": [469.65, 190.4, 28.11, 101.55]
+    }
+   }
+  },
+  {
+   "id": "ember-arena",
+   "name": "Огнена арена",
+   "note": "Вулканичен камък, обгорял метал, дракони",
+   "palette": {
+    "bg1": "#2b1714",
+    "bg2": "#190e0d",
+    "bg3": "#0b0808",
+    "ink": "#f7ece0",
+    "soft": "#c2a898",
+    "accent": "#e69f24",
+    "accent2": "#b81d24",
+    "onAccent": "#1d0d04",
+    "panel": "#1c1312",
+    "panel2": "#0e0908",
+    "glow": "#ff9a3a",
+    "good": "#3d4a1c"
+   },
+   "fallback": {
+    "field": "#1b1a1b",
+    "frame": "#3a332d",
+    "frame2": "#1d1917",
+    "pointA": "#8f1a1a",
+    "pointB": "#6b5028",
+    "line": "#e69f24",
+    "tray": "#0d0c0c"
+   },
+   "pieces": {
+    "light": {
+     "face": "#33271a",
+     "edge": "#8a6a35",
+     "mark": "#ffb62e"
+    },
+    "dark": {
+     "face": "#4a0f10",
+     "edge": "#5b4636",
+     "mark": "#ff3b30"
+    },
+    "die": {
+     "face": "#cdbb98",
+     "pip": "#9c1418"
+    }
+   },
+   "images": {
+    "boardBg": "ember-arena/board-bg.png",
+    "frame": "ember-arena/frame.png",
+    "checkerLight": "ember-arena/checker-light.png",
+    "checkerDark": "ember-arena/checker-dark.png",
+    "dice": [
+     "ember-arena/dice-1.png",
+     "ember-arena/dice-2.png",
+     "ember-arena/dice-3.png",
+     "ember-arena/dice-4.png",
+     "ember-arena/dice-5.png",
+     "ember-arena/dice-6.png"
+    ],
+    "preview": "ember-arena/preview.png"
+   },
+   "board": {
+    "w": 551.52,
+    "h": 346.32,
+    "pointWidth": 30.6,
+    "points": [
+     { "x": 467.79, "base": 318.92, "tip": 207.79 },
+     { "x": 437.19, "base": 318.92, "tip": 207.79 },
+     { "x": 406.59, "base": 318.92, "tip": 207.79 },
+     { "x": 375.99, "base": 318.92, "tip": 207.79 },
+     { "x": 345.39, "base": 318.92, "tip": 207.79 },
+     { "x": 314.79, "base": 318.92, "tip": 207.79 },
+     { "x": 237.25, "base": 318.92, "tip": 207.79 },
+     { "x": 206.65, "base": 318.92, "tip": 207.79 },
+     { "x": 176.05, "base": 318.92, "tip": 207.79 },
+     { "x": 145.45, "base": 318.92, "tip": 207.79 },
+     { "x": 114.85, "base": 318.92, "tip": 207.79 },
+     { "x": 84.25, "base": 318.92, "tip": 207.79 },
+     { "x": 84.25, "base": 29.46, "tip": 141.63 },
+     { "x": 114.85, "base": 29.46, "tip": 141.63 },
+     { "x": 145.45, "base": 29.46, "tip": 141.63 },
+     { "x": 176.05, "base": 29.46, "tip": 141.63 },
+     { "x": 206.65, "base": 29.46, "tip": 141.63 },
+     { "x": 237.25, "base": 29.46, "tip": 141.63 },
+     { "x": 314.79, "base": 29.46, "tip": 141.63 },
+     { "x": 345.39, "base": 29.46, "tip": 141.63 },
+     { "x": 375.99, "base": 29.46, "tip": 141.63 },
+     { "x": 406.59, "base": 29.46, "tip": 141.63 },
+     { "x": 437.19, "base": 29.46, "tip": 141.63 },
+     { "x": 467.79, "base": 29.46, "tip": 141.63 }
+    ],
+    "bar": {
+     "x": 276.02,
+     "top": [88.91, 148.35],
+     "bottom": [200.04, 259.48]
+    },
+    "field": {
+     "left": [67.71, 255.34],
+     "right": [296.7, 486.91],
+     "top": 28.43,
+     "bottom": 320.47
+    },
+    "trays": {
+     "leftTop": [31.53, 29.46, 25.84, 86.32],
+     "leftBottom": [31.53, 231.57, 25.84, 87.35],
+     "rightTop": [494.15, 29.46, 26.36, 86.32],
+     "rightBottom": [494.15, 231.57, 26.36, 87.35]
+    }
+   }
+  }
+ ]
+}
